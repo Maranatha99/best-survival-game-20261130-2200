@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NUSA BARA — Bertahan 7 Malam</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+
+  <div id="hud-top">
+    <div id="hud-day">Hari 1 / 7</div>
+    <div id="hud-clock">Siang 08:00</div>
+    <div id="hud-weather">Cerah</div>
+  </div>
+
+  <div id="hud-stats">
+    <div class="bar-row"><span class="bar-label">Nyawa</span><div class="bar"><div id="bar-hp" class="bar-fill hp"></div></div><span id="hp-num" class="bar-num">100</span></div>
+    <div class="bar-row"><span class="bar-label">Lapar</span><div class="bar"><div id="bar-hunger" class="bar-fill hunger"></div></div><span id="hunger-num" class="bar-num">100</span></div>
+    <div class="bar-row"><span class="bar-label">Api Unggun</span><div class="bar"><div id="bar-fire" class="bar-fill fire"></div></div><span id="fire-num" class="bar-num">—</span></div>
+  </div>
+
+  <div id="hud-inv"></div>
+  <div id="hud-msg"></div>
+
+  <div id="hud-craft">
+    <div id="craft-title">Kerajinan <span id="craft-hint">(C untuk tutup)</span></div>
+    <div id="craft-list"></div>
+  </div>
+
+  <div id="hud-help">WASD / panah: gerak &nbsp;·&nbsp; E: kumpul / pakai &nbsp;·&nbsp; Spasi: serang tombak &nbsp;·&nbsp; C: kerajinan &nbsp;·&nbsp; F: makan buah &nbsp;·&nbsp; G: makan daging</div>
+
+  <div id="overlay">
+    <div id="overlay-card">
+      <h1 id="overlay-title">NUSA BARA</h1>
+      <p id="overlay-sub">Bertahan 7 Malam di Pulau Terpencil</p>
+      <p id="overlay-text">Siang hari kumpulkan kayu, batu, buah dan serat. Malam hari serigala kelabu datang — jaga api unggun tetap menyala, bangun pondok, dan craft tombak. Bertahanlah sampai fajar hari ke-8.</p>
+      <button id="overlay-btn">MULAI BERTAHAN</button>
+      <p id="overlay-foot">6 resep kerajinan · 3 binatang buas · 4 cuaca · 7 malam</p>
+    </div>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

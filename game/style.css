@@ -1,0 +1,53 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; background: #0e2417; }
+body { font-family: "Trebuchet MS", Verdana, sans-serif; color: #fff7e0; overflow: hidden; }
+#wrap { position: relative; width: 1280px; height: 800px; margin: 0 auto; }
+#game { display: block; width: 1280px; height: 800px; background: #2e7d4f; }
+
+#hud-top { position: absolute; top: 10px; left: 50%; transform: translateX(-50%); display: flex; gap: 10px; }
+#hud-top > div { background: rgba(20, 40, 26, 0.82); border: 2px solid #d9b36c; border-radius: 10px; padding: 6px 14px; font-weight: bold; font-size: 17px; letter-spacing: 0.5px; }
+#hud-day { color: #ffd97a; }
+#hud-clock { color: #bfe3ff; }
+#hud-weather { color: #c8f7c5; }
+
+#hud-stats { position: absolute; top: 10px; left: 10px; background: rgba(20, 40, 26, 0.82); border: 2px solid #d9b36c; border-radius: 10px; padding: 8px 10px; width: 250px; }
+.bar-row { display: flex; align-items: center; gap: 6px; margin: 4px 0; font-size: 14px; }
+.bar-label { width: 82px; font-weight: bold; }
+.bar { flex: 1; height: 14px; background: rgba(0, 0, 0, 0.55); border-radius: 7px; overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 7px; transition: width 0.2s; }
+.bar-fill.hp { background: #e5484d; }
+.bar-fill.hunger { background: #f5a623; }
+.bar-fill.fire { background: #ff7a1a; }
+.bar-num { width: 30px; text-align: right; font-weight: bold; }
+
+#hud-inv { position: absolute; left: 10px; bottom: 10px; display: flex; gap: 8px; }
+.inv-slot { background: rgba(20, 40, 26, 0.85); border: 2px solid #d9b36c; border-radius: 10px; padding: 6px 10px; font-size: 16px; font-weight: bold; min-width: 74px; text-align: center; }
+.inv-slot small { display: block; font-size: 11px; color: #d8c9a3; font-weight: normal; }
+
+#hud-msg { position: absolute; left: 10px; bottom: 74px; max-width: 420px; font-size: 14px; }
+#hud-msg div { background: rgba(20, 40, 26, 0.78); border-radius: 6px; padding: 3px 8px; margin-top: 3px; display: inline-block; }
+
+#hud-craft { position: absolute; top: 10px; right: 10px; width: 300px; background: rgba(20, 40, 26, 0.92); border: 2px solid #d9b36c; border-radius: 12px; padding: 10px; display: none; }
+#hud-craft.open { display: block; }
+#craft-title { font-size: 17px; font-weight: bold; color: #ffd97a; margin-bottom: 8px; }
+#craft-hint { font-size: 12px; color: #d8c9a3; font-weight: normal; }
+.recipe { display: flex; align-items: center; gap: 8px; background: rgba(255, 255, 255, 0.07); border: 1px solid #6b8f5e; border-radius: 8px; padding: 7px 8px; margin-bottom: 6px; cursor: pointer; }
+.recipe:hover { background: rgba(255, 255, 255, 0.16); }
+.recipe.cant { opacity: 0.55; cursor: not-allowed; }
+.recipe .r-icon { font-size: 22px; }
+.recipe .r-body { flex: 1; }
+.recipe .r-name { font-weight: bold; font-size: 14px; }
+.recipe .r-cost { font-size: 12px; color: #d8c9a3; }
+.recipe .r-key { font-size: 12px; background: #d9b36c; color: #20301c; border-radius: 4px; padding: 2px 6px; font-weight: bold; }
+
+#hud-help { position: absolute; bottom: 10px; right: 10px; background: rgba(20, 40, 26, 0.78); border-radius: 8px; padding: 6px 10px; font-size: 13px; color: #efe6c8; }
+
+#overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(8, 26, 15, 0.55); }
+#overlay.hidden { display: none; }
+#overlay-card { background: rgba(18, 42, 26, 0.96); border: 3px solid #d9b36c; border-radius: 18px; padding: 28px 36px; text-align: center; max-width: 560px; }
+#overlay-title { font-size: 52px; letter-spacing: 4px; color: #ffd97a; }
+#overlay-sub { font-size: 19px; color: #bfe3ff; margin: 4px 0 14px; font-weight: bold; }
+#overlay-text { font-size: 15px; line-height: 1.5; color: #f2ead2; }
+#overlay-btn { margin-top: 18px; font-size: 19px; font-weight: bold; background: #e8a33d; color: #20301c; border: none; border-radius: 12px; padding: 12px 26px; cursor: pointer; font-family: inherit; }
+#overlay-btn:hover { background: #ffc95e; }
+#overlay-foot { margin-top: 14px; font-size: 13px; color: #d8c9a3; }
